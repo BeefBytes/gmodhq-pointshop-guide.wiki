@@ -31,4 +31,10 @@ Once you're happy with the position of your model, select `Copy world model tabl
 ![](https://i.imgur.com/DAXVs7W.png)
 
 ## Creating lua file for the Pointshop
+Copy the [template file](https://github.com/BeefBytes/gmodhq-pointshop-guide/blob/master/hat_template.lua) and paste the SWEP tool contents into the file. Replace `SWEP` keyword with `ITEM`. Check [example file](https://github.com/BeefBytes/gmodhq-pointshop-guide/blob/master/hat_example.lua) if instructions were unclear.
 
+### Naming conventions
+TODO
+
+## Testing your Pointshop content
+TODO
