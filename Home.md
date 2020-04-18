@@ -34,7 +34,41 @@ Once you're happy with the position of your model, select `Copy world model tabl
 Copy the [template file](https://github.com/BeefBytes/gmodhq-pointshop-guide/blob/master/hat_template.lua) and paste the SWEP tool contents into the copied template. Replace `SWEP` keyword with `ITEM`. Check [example file](https://github.com/BeefBytes/gmodhq-pointshop-guide/blob/master/hat_example.lua) if instructions were unclear.
 
 ### Naming conventions
-TODO
+It's very important to follow these naming conventions, failure to follow them will result in content not being accepted. 
 
-## Testing your Pointshop content
+#### Folder example - `2_1273191703_super_mario_hats`
+|       Part       | Description                         |
+|:----------------:|-------------------------------------|
+|         2        | Folder ID, used to identify content |
+|    1273191703    | Steam workshop addon ID             |
+| super_mario_hats | Simple name for the content         |
+
+**Note:** any default models which do not require additional addons will always use folder ID of `0`!
+
+#### File example - `2_1_astronaut_helmet.lua`
+|       Part       | Description                    |
+|:----------------:|--------------------------------|
+|         2        | Item ID, must match folder ID! |
+|         1        | Represents item type           |
+| astronaut_helmet | Simple name for the item       |
+
+
+#### Item types
+| ID | Description                                       |
+|:--:|---------------------------------------------------|
+|  1 | Hats and masks, anything that goes on user's head |
+|  2 | Accessories                                       |
+|  3 | Trails                                            |
+
+#### Content currently being used
+| Folder ID |                                   Workshop ID                                   |    Folder Name   | Workshop Title               |
+|:---------:|:-------------------------------------------------------------------------------:|:----------------:|------------------------------|
+|     0     |                                       None                                      |      default     | Default models               |
+|     1     | [1426577189](https://steamcommunity.com/sharedfiles/filedetails/?id=1426577189) |       crash      | Crash: N. Sane Trilogy pack  |
+|     2     | [1273191703](https://steamcommunity.com/sharedfiles/filedetails/?id=1273191703) | super_mario_hats | Super Mario Odyssey Hats     |
+|     3     |  [130241144](https://steamcommunity.com/sharedfiles/filedetails/?id=130241144)  |  one_piece_hats  | One Piece Hats and Misc Pack |
+|     4     |  [129736354](https://steamcommunity.com/sharedfiles/filedetails/?id=129736354)  |    roblox_hats   | Roblox Hats Pack             |
+
+
+### Testing your Pointshop content
 TODO
