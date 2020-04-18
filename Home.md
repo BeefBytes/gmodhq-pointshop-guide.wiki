@@ -97,7 +97,7 @@ SH_POINTSHOP:RegisterItem(ITEM)
 |  3 | Trails         | Stuff that follows you back home    |
 |  4 | Player models  | Well.. player models                |
 
-#### Content currently being used
+#### Currently being used content
 | Folder ID |                                   Workshop ID                                   |    Folder Name   | Workshop Title               |
 |:---------:|:-------------------------------------------------------------------------------:|:----------------:|------------------------------|
 |     0     |                                       None                                      |      default     | Default models               |
