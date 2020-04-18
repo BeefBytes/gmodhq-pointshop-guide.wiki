@@ -30,11 +30,47 @@ Once you're happy with the position of your model, select `Copy world model tabl
 
 ![](https://i.imgur.com/DAXVs7W.png)
 
-## Creating lua file for the Pointshop
-Copy the [template file](https://github.com/BeefBytes/gmodhq-pointshop-guide/blob/master/hat_template.lua) and paste the SWEP tool contents into the copied template. Replace `SWEP` keyword with `ITEM`. Check [example file](https://github.com/BeefBytes/gmodhq-pointshop-guide/blob/master/hat_example.lua) if instructions were unclear.
+## Adding content to the Pointshop
+The complex part! Make sure to follow all of the instructions below! Correct file formatting and naming is very important.
 
-### Naming conventions
-It's very important to follow these naming conventions, failure to follow them will result in content not being accepted. 
+### Creating the lua file
+- Copy the [template file](https://github.com/BeefBytes/gmodhq-pointshop-guide/blob/master/hat_template.lua) and paste the SWEP tool contents into the copied template. 
+- Replace `SWEP` keyword with `ITEM`
+
+#### Example
+File name: `0_1_bomb_head.lua`
+
+``` lua
+ITEM = {}
+
+ITEM.ClassName = "0_1_bomb_head"
+ITEM.Name = "Bomb Head"
+ITEM.Description = "It's looking bomb!"
+ITEM.Model = "models/Combine_Helicopter/helicopter_bomb01.mdl"
+
+ITEM.PointsCost = 100
+ITEM.PremiumPointsCost = 0
+
+ITEM.FocusPart = "head"
+
+ITEM.WElements = {
+	["base"] = { type = "Model", model = "models/Combine_Helicopter/helicopter_bomb01.mdl", bone = "ValveBiped.Bip01_Head1", rel = "", pos = Vector(1.557, -0.519, 1.557), angle = Angle(-1.17, 5.843, -90), size = Vector(0.5, 0.5, 0.5), color = Color(255, 255, 255, 255), surpresslightning = false, material = "", skin = 0, bodygroup = {} }
+}
+
+SH_POINTSHOP:RegisterItem(ITEM)
+```
+| Option           | Description                                                                                                                     |
+|------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| ITEM.ClassName   | Class name has to follow the file naming conventions listed below. The class name normally always matches the file name.        |
+| ITEM.Name        | Name is what is going to be displayed inside the Pointshop interface                                                            |
+| ITEM.Description | Item's description                                                                                                              |
+| ITEM.Model       | Model path, has to match the model path from SCK's copied code                                                                  |
+| ITEM.PointsCost  | The amount of points the item costs                                                                                             |
+| ITEM.FocusPart   | Which part should Pointshop's interface be focused at when displaying the item. Normally matches whatever bone you have chosen. |
+
+
+### File naming conventions
+:exclamation: It's very important to follow these naming conventions, failure to follow them will result in content not being accepted. 
 
 #### Folder example - `2_1273191703_super_mario_hats`
 |       Part       | Description                         |
