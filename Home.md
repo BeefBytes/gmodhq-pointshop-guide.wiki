@@ -70,7 +70,7 @@ SH_POINTSHOP:RegisterItem(ITEM)
 
 
 ### File naming conventions
-:exclamation: It's very important to follow these naming conventions, failure to follow them will result in content not being accepted. 
+:exclamation:It's very important to follow these naming conventions, failure to follow them will result in content not being accepted. 
 
 #### Folder example - `2_1273191703_super_mario_hats`
 |       Part       | Description                         |
