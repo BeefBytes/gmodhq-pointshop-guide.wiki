@@ -54,11 +54,12 @@ It's very important to follow these naming conventions, failure to follow them w
 
 
 #### Item types
-| ID | Description                                       |
-|:--:|---------------------------------------------------|
-|  1 | Hats and masks, anything that goes on user's head |
-|  2 | Accessories                                       |
-|  3 | Trails                                            |
+| ID | Category       | Description                         |
+|:--:|----------------|-------------------------------------|
+|  1 | Hats and masks | Anything that goes on player's head |
+|  2 | Accessories    | Anything that's not a hat or mask   |
+|  3 | Trails         | Stuff that follows you back home    |
+|  4 | Player models  | Well.. player models                |
 
 #### Content currently being used
 | Folder ID |                                   Workshop ID                                   |    Folder Name   | Workshop Title               |
