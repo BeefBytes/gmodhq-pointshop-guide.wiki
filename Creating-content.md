@@ -1,5 +1,3 @@
-# Creating content
-
 This is a guide for creating Pointshop content for GmodHQ servers. 
 
 **Required resources**
