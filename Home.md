@@ -4,4 +4,4 @@ This guide is for creating, adding and testing Pointshop content for GmodHQ serv
 **Sections**
 1. [Creating](https://github.com/BeefBytes/gmodhq-pointshop-guide/wiki/1.-Creating)
 2. [Adding](https://github.com/BeefBytes/gmodhq-pointshop-guide/wiki/2.-Adding)
-3. [Testing](https://github.com/BeefBytes/gmodhq-pointshop-guide/wiki/3-Testing)
+3. [Testing](https://github.com/BeefBytes/gmodhq-pointshop-guide/wiki/3.-Testing)
